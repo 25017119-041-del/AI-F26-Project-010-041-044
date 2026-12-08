@@ -10,7 +10,8 @@ AI Calories Tracker is an AI-powered application designed to help users understa
 ## Problem Statement
 People do not know how many calories they eat in a day. They eat unhealthy food without knowing its calories. This causes health problems like weight gain and weakness.
 
-## Proposed Solution
+## Propoies
+- Pythonsed Solution
 Our tracker will use AI to analyze food images and give:
 - Name of the food
 - Total Calories
@@ -59,12 +60,26 @@ flowchart TD
 
 
 All nutritional values will be estimates and may vary according to ingredients and portion sizes.
-## Tools and Technologies
-- Python
+## Tools and Technolog
 - Pillow
 - Pandas
 - OpenRouter API
 - GitHub
+## Project Plan
 
+1. First, we will create a simple interface for uploading food images.
+2. Then, we will use an AI model to identify food items from the uploaded images.
+3. Next, we will estimate calories, proteins, carbohydrates, and fats.
+4. We will save meal records using Python.
+5. Finally, we will generate a daily nutrition summary and test the application.
+## Risks
+
+- AI may identify some food items incorrectly.
+- Calorie and nutrition estimates may not be completely accurate.
+- Poor image quality may affect food identification.
+- Internet connection may be required to access the AI API.
+- API usage may have limits or costs.
+
+We will reduce these risks by asking users to confirm unclear food items and explaining that all nutrition values are estimates.
 ## Expected Outcome
 Our AI Calories Tracker will provide an easy-to-use application that helps users identify food items and estimate their nutritional values. It will maintain daily meal records and generate nutrition summaries. The application will help users understand their food intake and make informed food choices.
