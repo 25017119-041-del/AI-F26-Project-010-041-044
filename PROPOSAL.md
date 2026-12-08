@@ -43,17 +43,17 @@ Our AI Calories Tracker will work as an intelligent agent that receives food ima
 ## Agent Workflow Diagram
 ```mermaid
 flowchart TD
-    A([Start]) --> B[User uploads food image]
-    B --> C[Perceive: Receive image]
-    C --> D[Decide: AI identifies food]
-    D --> E[Estimate portion size]
-    E --> F[Estimate nutrition]
-    F --> G{Information clear?}
-    G -- No --> H[Ask user for confirmation]
+    A([Start]) --> B["User uploads food image"]
+    B --> C["Perceive: Receive image"]
+    C --> D["Decide: Identify food"]
+    D --> E["Estimate portion size"]
+    E --> F["Estimate nutrition"]
+    F --> G{"Information clear?"}
+    G -->|No| H["Ask user for confirmation"]
     H --> D
-    G -- Yes --> I[Act: Display nutrition]
-    I --> J[Save meal record]
-    J --> K[Update daily summary]
+    G -->|Yes| I["Act: Display nutrition"]
+    I --> J["Save meal record"]
+    J --> K["Update daily summary"]
     K --> L([End])
 ```
 
@@ -67,4 +67,4 @@ All nutritional values will be estimates and may vary according to ingredients a
 - GitHub
 
 ## Expected Outcome
-A simple and smart app that helps users to track their daily calories and eat healthy food.
+Our AI Calories Tracker will provide an easy-to-use application that helps users identify food items and estimate their nutritional values. It will maintain daily meal records and generate nutrition summaries. The application will help users understand their food intake and make informed food choices.
