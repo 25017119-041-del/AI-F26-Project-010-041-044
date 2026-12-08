@@ -17,7 +17,48 @@ Our tracker will use AI to analyze food images and give:
 - Proteins, Carbs and Fats
 - Health Score out of 10
 - Daily Calories Summary
+## Agent Design
 
+
+Our AI Calories Tracker will work as an intelligent agent that receives food images, analyzes them, makes decisions, and provides nutritional information to users.
+
+1. Perceive (Input)
+
+- The user uploads a picture of their meal.
+- The agent receives the food image.
+- The image is prepared for AI analysis.
+
+2. Decide (Processing)
+
+- The AI model analyzes the image and identifies the food items.
+- The agent estimates the food portion size.
+- It estimates calories, proteins, carbohydrates, and fats.
+- If the food or portion size is unclear, the agent asks the user for confirmation.
+
+3. Act (Output)
+
+- The agent displays the identified food name and estimated nutritional values.
+- It saves the meal record.
+- It updates the user's daily nutrition summary.
+## Agent Workflow Diagram
+```mermaid
+flowchart TD
+    A([Start]) --> B[User uploads food image]
+    B --> C[Perceive: Receive image]
+    C --> D[Decide: AI identifies food]
+    D --> E[Estimate portion size]
+    E --> F[Estimate nutrition]
+    F --> G{Information clear?}
+    G -- No --> H[Ask user for confirmation]
+    H --> D
+    G -- Yes --> I[Act: Display nutrition]
+    I --> J[Save meal record]
+    J --> K[Update daily summary]
+    K --> L([End])
+```
+
+
+All nutritional values will be estimates and may vary according to ingredients and portion sizes.
 ## Tools and Technologies
 - Python
 - Pillow
